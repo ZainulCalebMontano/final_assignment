@@ -1,4 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
+import { ThemeSwitcher } from '../contexts/ThemeSwitcher';
 import './Navbar.css';
 
 export function Navbar() {
@@ -38,6 +39,7 @@ export function Navbar() {
             </Link>
           </li>
         </ul>
+        <ThemeSwitcher />
       </div>
     </nav>
   );
