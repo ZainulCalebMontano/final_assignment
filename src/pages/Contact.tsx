@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { ContactForm, ContactFormData } from '../components/ContactForm';
+import type { ContactFormData } from '../components/ContactForm';
+import { ContactForm } from '../components/ContactForm';
 import { Modal } from '../components/Modal';
-import { useTheme } from '../contexts/ThemeContext';
+import { useTheme } from '../contexts/useTheme';
 import './Contact.css';
 
 export function Contact() {

@@ -1,4 +1,4 @@
-import { useTheme } from './ThemeContext';
+import { useTheme } from './useTheme';
 import './ThemeSwitcher.css';
 
 export function ThemeSwitcher() {
